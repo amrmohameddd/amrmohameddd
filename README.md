@@ -73,5 +73,5 @@ A graduation project combining web development and IoT technologies.
 
 ## 🤝 Connect With Me
 
-- GitHub: [amrmohameddd](https://github.com/amrmohameddd)
 - LinkedIn: [Amr Mohamed](https://www.linkedin.com/in/-amr-mohamed-77-/)
+- Email: amrm28840@gmail.com
